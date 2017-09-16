@@ -28,7 +28,7 @@ An operator definition looks like:
 * _(`X + Y`)_ --- syntax
 * **example:** `1 + 1` --- example use
 * _returns_ --- effect
-* 2 --- effect details according to example
+* `2` --- effect details according to example
 
 What variable names mean in operator syntax:
 ```
@@ -43,9 +43,9 @@ H is operator3
 I is none
 J is none
 K is none
-L is table1
-M is table2
-N is table3
+L is csv1
+M is csv2
+N is csv3
 O is variable name
 P is none
 Q is none
